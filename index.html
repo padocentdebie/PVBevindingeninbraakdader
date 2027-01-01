@@ -587,14 +587,24 @@ import { getAnalytics } from "https://www.gstatic.com/firebasejs/10.12.2/firebas
 import { getDatabase, ref, set, push, onValue, update, remove, get, runTransaction } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
 
 const firebaseConfig = {
-  apiKey: "AlzaSyAHpzoRnkh6OPysUptwoxBDziwqgRUzzOk",
-  authDomain: "sinterklaasavond.firebaseapp.com",
-  databaseURL: "https://sinterklaasavond-default-rtdb.europe-west1.firebasedatabase.app",
-  projectId: "sinterklaasavond",
-  storageBucket: "sinterklaasavond.firebasestorage.app",
-  messagingSenderId: "154605798802",
-  appId: "1:154605798802:web:a319ebd7e2f70e9587ed4b",
-  measurementId: "G-57K33ZLJB8"
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+const firebaseConfig = {
+  apiKey: "AIzaSyB12mTMBnuxdC4W4htyFO_C7Dnh3maVKew",
+  authDomain: "decoroefening.firebaseapp.com",
+  databaseURL: "https://decoroefening-default-rtdb.europe-west1.firebasedatabase.app",
+  projectId: "decoroefening",
+  storageBucket: "decoroefening.firebasestorage.app",
+  messagingSenderId: "945998495824",
+  appId: "1:945998495824:web:a76dc7519b3b262a021155"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
 };
 
 const app = initializeApp(firebaseConfig);
